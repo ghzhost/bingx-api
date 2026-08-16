@@ -1,10 +1,8 @@
-import {
-  AccountInterface,
-  DefaultSignatureParameters,
-  Endpoint,
-  EndpointInterface,
-  SignatureParametersInterface,
-} from 'bingx-api/bingx';
+import { AccountInterface } from 'bingx-api/bingx/account/account.interface';
+import { DefaultSignatureParameters } from 'bingx-api/bingx/account/default-signature-parameters';
+import { Endpoint } from './endpoint';
+import { EndpointInterface } from './endpoint.interface';
+import { SignatureParametersInterface } from 'bingx-api/bingx/account/signature-parameters.interface';
 
 export class BingxDeleteListenKeyEndpoint<R = void>
   extends Endpoint
